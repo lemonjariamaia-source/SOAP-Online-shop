@@ -158,7 +158,7 @@ function demoLogin(event) {
 
   const email = document.getElementById("login-email").value;
 
-  alert("Welcome to PureGlow! Demo login submitted for " + email);
+  alert("Welcome to Let's Glow! Demo login submitted for " + email);
 
   closeLogin();
 }
