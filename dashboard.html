@@ -6,19 +6,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sales Dashboard | Let's Glow</title>
   <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
+
 <header>
-  <a class="logo" href="index.html">Let's <span>Glow</span></a>
-<nav>
-  <a href="index.html">Home</a>
-  <a href="shop.html">Shop</a>
-  <a href="product.html?id=0">Products</a>
-  <a href="about.html">Our Story</a>
-  <a href="dashboard.html">Dashboard</a>
-  <a href="contact.html">Contact</a>
-</nav>
+  <a class="logo" href="index.html">Let's <span>Glow.</span></a>
+
+  <button class="menu-toggle" id="menu-toggle"
+    aria-label="Open navigation menu"
+    aria-expanded="false">
+    ☰
+  </button>
+
+  <nav id="main-nav">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">Our Story</a>
+    <a href="product.html">Products</a>
+    <a href="dashboard.html"class="active">Dashboard</a>
+    <a href="contact.html" >Contact</a>
+  </nav>
  
 </header>
 
@@ -87,37 +96,50 @@
   </section>
 
   <section class="section" style="padding-left:0;padding-right:0">
-    <h2>Store Information</h2>
+  
     <br>
-    <div class="Slogan-grid">
-      <div class="Slogan">
-        <h3>9 Products</h3>
-        <p>Active soap products</p>
+     <section class="section">
+
+    <div class="slogan-grid">
+      <div class="slogan">
+          <span class="slogan-icon" aria-hidden="true">🌿</span>
+        <h3>Natural Ingredients</h3>
+        <p>Thoughtfully selected ingredients.</p>
       </div>
-      <div class="Slogan">
-        <h3>5 Categories</h3>
-        <p>Natural, Floral, Fresh, Special and Sweet</p>
+      <div class="slogan">
+        <span class="slogan-icon" aria-hidden="true">✋</span>
+        <h3>Handcrafted</h3>
+        <p>Made with care in small batches.</p>
       </div>
-      <div class="Slogan">
-        <h3>Newsletter</h3>
-        <p>Subscription interface active</p>
+      <div class="slogan">
+         <span class="slogan-icon" aria-hidden="true">♻</span>
+        <h3>Mindful Packaging</h3>
+        <p>A little kinder to our planet.</p>
       </div>
     </div>
   </section>
+
 </main>
 
 <footer>
   <a class="logo" href="index.html">Let's <span>Glow.</span></a>
-    <a href="about.html">about</a>
-    <a href="shop.html">Shop</a>
- <a href="product.html">Product</a>
+   <a href="shop.html">Shop</a> 
+  <a href="about.html">about</a>
+   <a href="product.html">Product</a>
  <a href="contact.html">Contact</a>
   
-
+  <div class="social-links">
+    <a href="https://www.instagram.com/yourname" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://www.facebook.com/yourname" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+    <a href="https://www.pinterest.com/yourname" target="_blank" rel="noopener" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+    <a href="https://www.tiktok.com/@yourname" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+  </div>
   
    <p>© 2026 Let's Glow by MAIKO. All rights reserved.</p>
 </footer>
 
+<script src="./menu.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>

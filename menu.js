@@ -1,11 +1,7 @@
-const menuButton = document.getElementById("menu-toggle");
-const navigation = document.getElementById("main-nav");
+const toggle = document.getElementById("menu-toggle");
+const nav = document.getElementById("main-nav");
 
-menuButton.addEventListener("click", () => {
-  navigation.classList.toggle("active");
-
-  const isOpen = navigation.classList.contains("active");
-
-  menuButton.setAttribute("aria-expanded", isOpen);
-  menuButton.textContent = isOpen ? "✕" : "☰";
+toggle.addEventListener("click", () => {
+  const open = nav.classList.toggle("active");
+  toggle.setAttribute("aria-expanded", open);
 });
