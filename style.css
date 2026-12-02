@@ -61,7 +61,7 @@ header {
     0 0 10px #FFB300,
     0 0 20px #FF9500,
     0 0 40px #FF9500;
-  animation: neon-pulse 1.5s ease-in-out infinite alternate;
+  animation: neon-pulse 0.5s ease-in-out infinite alternate;
 }
 
 @keyframes neon-pulse {
